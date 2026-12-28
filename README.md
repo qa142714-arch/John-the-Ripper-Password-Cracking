@@ -1,4 +1,4 @@
-# Password Security Auditing & Recovery Lab
+# Password Security Auditing & Recovery Lab(By Using John The Ripper Tool)
 
 An educational, hands-on project demonstrating password-hash auditing and recovery with **John the Ripper** in a controlled Windows lab. All tests use files and hashes created for this project or otherwise explicitly authorized for testing.
 
